@@ -2,13 +2,15 @@
 
 A compact aerial-object detector with a reproducible experiment trail and a local CPU demo. Built around YOLO11n, VisDrone, and ONNX Runtime.
 
+**[Open the live browser demo](https://www.puneetpal.com/demos/aerovision/index.html)** · [Portfolio project](https://www.puneetpal.com/projects?project=16)
+
 **Frozen v1:** whole-image inference at 1280, confidence 0.30, class-aware NMS IoU 0.7. On 1,610 held-out test-dev images, increasing inference resolution from 640 to 1280 improved AP from **13.69% to 18.61%** and small-object AP from **4.86% to 11.30%**, using the same trained checkpoint.
+
+![Small-object detection accuracy and T4 latency across inference settings](docs/assets/accuracy-latency.png)
 
 ![AeroVision Lab interface](docs/assets/demo-home.png)
 
 The public page combines an interactive results study (resolution, tiling, held-out class AP, training/export workflow) with the live image detector. Charts link to the original experiment records and separate T4 measurements from browser timings.
-
-**[Open the live browser demo](https://www.puneetpal.com/demos/aerovision/index.html)** · [Portfolio project](https://www.puneetpal.com/projects?project=16)
 
 ## Try the demo
 
